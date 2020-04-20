@@ -1,1 +1,1 @@
-Welcome to the GPRdemo wiki!
+Gaussian Process Regression consists of a set of random variables, where every finite collection of these variables has a multivariate normal distribution where all the finite linear combinations of the variables are normally distributed. 
